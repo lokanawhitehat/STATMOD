@@ -1,4 +1,12 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/-6bzyUN-)
+## About
+This repository contains a Git exercise demonstrating how to resolve merge conflicts and compare algorithm performance.
+
+Skills demonstrated:
+- Git branching & merging
+- Conflict resolution
+- Performance comparison (NumPy vs loop)
+-
+- [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/-6bzyUN-)
 # Git Exercise: Fix a Merge Conflict
 
 1. Clone this repository to your local computer.
